@@ -1,5 +1,7 @@
 # Reports
 
-This directory contains my cybersecurity reports and study guides.
+| Study guide | Related practice |
+| --- | --- |
+| [Linux Fundamentals Part 1 (PDF)](Linux%20Fundamentals%20Part%201.pdf) | [Inspect a text file](../Linux/) |
 
-# Available Reports
+[All published work](../README.md#published-work)
