@@ -1,24 +1,26 @@
 # Cybersecurity Learning Journey
 
-Hi! I'm Gasim, a Cyber Security student at Vilnius University.
+I'm Gasim, a Cyber Security student at Vilnius University. I use this repository to document my lab work, keep study notes and practise explaining what I learn.
 
-This repository documents my cybersecurity learning journey.
+## Published work
 
-## Topics
+| Title | Collection | Format |
+| --- | --- | --- |
+| [Linux Fundamentals Part 1](Reports/Linux%20Fundamentals%20Part%201.pdf) | [Reports](Reports/) | PDF |
+| RootMe | [TryHackMe](TryHackMe/) | Lab write-up |
 
-- Linux
-- Networking
-- Python
-- Bash Scripting
-- Web Security
-- Cryptography
-- CTF Write-ups
-- Wireshark
-- TryHackMe
-- Hack The Box
+Browse the [CTF write-ups](CTF-Writeups/) for the same work grouped by activity.
 
-## Goals
+## Practice with a sample log
 
-- Build practical cybersecurity skills
-- Document my progress
-- Share useful notes and scripts
+How many times did each event occur? Start with [four fictional log entries](Notes/events.log.txt). Follow the [Linux exercise](Linux/) to inspect the file, then compare the [Bash](Bash/) and [Python](Python/) solutions. The [scripts guide](Scripts/) lists cases to test when you adapt either solution.
+
+## Study roadmap
+
+| Area | Study prompts |
+| --- | --- |
+| Network traffic | [Networking](Networking/) · [Wireshark](Wireshark/) |
+| Application security | [Web security](Web-Security/) · [Cryptography](Cryptography/) |
+| Lab journal | [TryHackMe](TryHackMe/) · [Hack The Box](HackTheBox/) |
+
+My goals are to build practical skills, document progress and share reusable notes and scripts. I keep a [study note template](Notes/) for recording observations and open questions.

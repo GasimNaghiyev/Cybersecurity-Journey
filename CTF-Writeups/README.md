@@ -1,7 +1,8 @@
-# Cybersecurity Writeups
+# CTF write-ups
 
-This folder contains beginner-friendly cybersecurity reports and walkthroughs.
+These two TryHackMe documents also appear in the [TryHackMe collection](../TryHackMe/). Each title represents one piece of work.
 
-## Available Writeups
-- TryHackMe - Linux Fundamentals part 1
-- TryHackMe - RootMe
+- [Linux Fundamentals Part 1 (PDF)](../Reports/Linux%20Fundamentals%20Part%201.pdf)
+- [RootMe lab write-up (PDF)](TryHackMe_RootMe_Lab_Write-Up.pdf)
+
+[Back to the portfolio](../README.md)
