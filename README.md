@@ -2,6 +2,16 @@
 
 I'm Gasim, a Cyber Security student at Vilnius University. I use this repository to document my lab work, keep study notes and practise explaining what I learn.
 
+## Featured project · Session timeline
+
+**Can you trust a session count based on START events alone?** The [sample log](Scripts/timeline/example.txt) contains four starts. One repeats while a session is open and one never closes. Only two sessions contribute to the measured **9 minutes**.
+
+[Read the report](Scripts/timeline/report.md) · [Run the Python tool](Scripts/timeline/) · [Inspect the tests](Scripts/timeline/test_timeline.py)
+
+```sh
+python3 Scripts/timeline/timeline.py Scripts/timeline/example.txt
+```
+
 ## Published work
 
 | Title | Collection | Format |

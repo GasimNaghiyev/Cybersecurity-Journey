@@ -1,4 +1,8 @@
-# Script practice
+# Scripts
+
+[Session timeline](timeline/) reconstructs sessions and flags inconsistent events. [View the example report](timeline/report.md).
+
+## Event counting practice
 
 Use these checks when turning the [Bash](../Bash/) or [Python](../Python/) example into a standalone script. Start each test with a fresh copy of the [sample log](../Notes/events.log.txt) and point the example at that copy.
 
